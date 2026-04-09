@@ -1,0 +1,19 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--bg-primary);
+}
+
+/* When encryption panel is visible, shrink the chat window */
+.layout > :nth-child(2) {
+  min-width: 0;
+  flex: 1;
+}
+
+@media (max-width: 1100px) {
+  /* Hide encryption panel on smaller screens */
+  .layout > :nth-child(3) {
+    display: none;
+  }
+}
