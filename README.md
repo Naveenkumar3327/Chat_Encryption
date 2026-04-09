@@ -242,4 +242,4 @@ MIT License - feel free to use this project for learning and development.
 
 ---
 
-**Built with ❤️ for secure communication**
+
